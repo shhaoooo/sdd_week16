@@ -1,5 +1,5 @@
 """共用設定。"""
-TONES = ["正式", "親切"]
+TONES = ["正式", "親切", "熱情"]
 MIN_CHARS = 50
 MAX_CHARS = 800
 MAX_TIPS = 3
