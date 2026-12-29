@@ -36,3 +36,7 @@ python -m venv .venv
 | `app.py` | Gradio 介面與事件綁定，選擇正式或示範模式 |
 | `requirements.txt`、`demo.bat` | 相依套件與 Windows 示範啟動 |
 | `.gitignore`、`.env.example`、`.gitattributes` | 排除敏感檔案、空白設定範本、換行格式 |
+
+## 測試與持續整合
+
+`tests/` 的 pytest 測試以假的 AI 執行，不需金鑰。執行 `.\.venv\Scripts\python.exe -m pytest -q`。工作流程 `.github/workflows/ci.yml` 在對 main 提出 PR 和更新 main 時執行測試並建立離線介面。將 `test` 設為 main 必須通過的狀態檢查。
