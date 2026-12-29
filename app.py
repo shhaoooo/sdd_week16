@@ -35,6 +35,7 @@ def create_app(demo=False):
 
     with gr.Blocks(title="拾句｜AI 自傳修飾小幫手", css=CSS, analytics_enabled=False,
                    theme=gr.themes.Soft(primary_hue="emerald", font=["system-ui", "sans-serif"])) as page:
+        gr.Markdown(f"貼上 {MIN_CHARS}–{MAX_CHARS} 字的自傳或申請動機，選擇語氣，再按「開始改寫」。")
         gr.HTML(f"<p>拾句　/　個人寫作室</p><h1>AI 自傳修飾小幫手</h1><p>{mode}</p>", elem_id="heading")
         with gr.Row():
             with gr.Column():
